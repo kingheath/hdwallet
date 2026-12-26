@@ -19,7 +19,7 @@
   "dependencies": {
     "@shapeshiftoss/hdwallet-core": "^0.18.2",
     "@shapeshiftoss/hdwallet-keepkey": "^0.18.2",
-    "axios": "^0.18.0",
+    "axios": "^0.36.0",
     "bytebuffer": "^5.0.1",
     "eventemitter2": "^5.0.1"
   },
